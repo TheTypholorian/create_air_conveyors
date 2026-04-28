@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.typho.create_air_conveyors.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ChainConveyorBlockEntityConnectionStatsMixin",
+    "ChainConveyorBlockEntityMixin",
+    "ChainConveyorConnectionHandlerMixin",
+    "ChainConveyorRendererMixin",
+    "ChainConveyorRidingHandlerMixin",
+    "ChainConveyorVisualMixin",
+    "PackagePortTargetChainConveyorFrogportTargetMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
